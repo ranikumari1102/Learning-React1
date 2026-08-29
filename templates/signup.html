@@ -1,0 +1,37 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - Ticket Booking</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <div class="signup-background">
+    <div class="signup-container">
+      <h2>Create Account</h2>
+
+      {% if messages %}
+        {% for message in messages %}
+          <p class="message">{{ message }}</p>
+        {% endfor %}
+      {% endif %}
+
+      <form method="POST" id="signup-form">
+        {% csrf_token %}
+        <input autocomplete="off" type="text" id="signup-name" name="username" placeholder="Full Name" required>
+        <input autocomplete="off" type="email" id="signup-email" name="email" placeholder="Email" required>
+        <input autocomplete="off" type="password" id="signup-password" name="password" placeholder="Password" required>
+        <input autocomplete="off" type="password" id="signup-confirm" name="password2" placeholder="Confirm Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+
+      <p>Already have an account? <a href="{% url 'login' %}">Login here</a></p>
+    </div>
+  </div>
+  <script src="{% static 'script.js' %}"></script>
+</body>
+</html>
+

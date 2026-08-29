@@ -1,0 +1,362 @@
+{% load static %}
+
+{% include 'header.html' %}
+
+<!-- Category Buttons Row -->
+<div class="all-movie">
+<div class="movie-filters">
+  <button class="filter-btn active" onclick="filterMovies('adult', this)">Adult</button>
+  <button class="filter-btn" onclick="filterMovies('horror', this)">Horror</button>
+  <button class="filter-btn" onclick="filterMovies('children', this)">Children</button>
+  <button class="filter-btn" onclick="filterMovies('telugu', this)">Telugu</button>
+  <button class="filter-btn" onclick="filterMovies('gujarati', this)">Gujarati</button>
+</div>
+
+<div class="movie-gallery">
+  <!-- Adult -->
+ <div class="movie-card adult">
+  <img src="{% static 'images/chup.jpg' %}" class="movie-img" alt="Shaitan">
+     <div class="movie-overlay">
+      <div class="movie-info">
+        <span class="movie-title">Chup</span>
+        <span class="movie-duration"> 2h 14min</span>
+      </div>
+        <button class="like-btn">&#10084;</button> 
+    </div>
+  </div>
+
+<div class="movie-card adult">
+  <img src="{% static 'images/dhadak2.jpg' %}" class="movie-img" alt="Shaitan">
+  <div class="movie-overlay">
+    <div class="movie-info">
+        <span class="movie-title">Dhadak 2</span>
+        <span class="movie-duration"> 2h 20min</span>
+   </div>
+        <button class="like-btn">&#10084;</button> 
+  </div>
+  </div>
+
+<div class="movie-card adult">
+  <img src="{% static 'images/blurrr.jpg' %}" class="movie-img" alt="Shaitan">
+  <div class="movie-overlay">
+    <div class="movie-info">
+        <span class="movie-title">Blurr</span>
+        <span class="movie-duration"> 2h 35min</span>
+   </div>
+        <button class="like-btn">&#10084;</button> 
+  </div>
+ </div>
+
+
+<!-- Next 3 movie-card elements will go to bottom row -->
+ <div class="movie-card adult">
+  <img src="{% static 'images/1704108561_salaar.jpg' %}" class="movie-img" alt="Shaitan">
+  <div class="movie-overlay">
+    <div class="movie-info">
+        <span class="movie-title">Salaar</span>
+        <span class="movie-duration"> 2h 40min</span>
+   </div>
+        <button class="like-btn">&#10084;</button> 
+  </div>
+  </div>
+
+  <div class="movie-card adult">
+  <img src="{% static 'images/Jigra-Official-Teaser-Trailer.jpg' %}" class="movie-img" alt="Shaitan">
+  <div class="movie-overlay">
+    <div class="movie-info">
+        <span class="movie-title">Jigra</span>
+        <span class="movie-duration"> 2h 30min</span>
+   </div>
+        <button class="like-btn">&#10084;</button> 
+  </div>
+  </div>
+
+    <div class="movie-card adult">
+  <img src="{% static 'images/yodha.jpg' %}" class="movie-img" alt="Shaitan">
+  <div class="movie-overlay">
+    <div class="movie-info">
+        <span class="movie-title">Yodha</span>
+        <span class="movie-duration"> 2h 45min</span>
+   </div>
+        <button class="like-btn">&#10084;</button> 
+  </div>
+  </div>
+
+<!-- Horror -->
+ 
+    <div class="movie-card horror">
+    <img src="{% static 'images/bhoot-movie-review.jpg' %}" class="movie-img" alt="Stree">
+      <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Bhoot</span>
+             <span class="movie-duration"> 2h 30min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+ 
+   <div class="movie-card horror">
+    <img src="{% static 'images/maa.jpg' %}" class="movie-img" alt="Stree">
+      <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Maa</span>
+             <span class="movie-duration"> 2h 24min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+   <div class="movie-card horror">
+    <img src="{% static 'images/chhorii-2.jpg' %}" class="movie-img" alt="Stree">
+      <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Chhorii-2</span>
+             <span class="movie-duration"> 2h 45min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card horror">
+    <img src="{% static 'images/pari.jpg' %}" class="movie-img" alt="Stree">
+      <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Pari</span>
+             <span class="movie-duration"> 2h 10min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+   <div class="movie-card horror">
+    <img src="{% static 'images/bulbul.jpg' %}" class="movie-img" alt="Stree">
+      <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Bulbbul</span>
+             <span class="movie-duration"> 2h 15min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+
+ <div class="movie-card horror">p
+    <img src="{% static 'images/vicious.jpg' %}" class="movie-img" alt="Stree">
+      <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Vicious</span>
+             <span class="movie-duration"> 2h 20min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+<!-- Children -->
+ 
+<div class="movie-card children">
+    <img src="{% static 'images/bfg2.0.jpg' %}" class="movie-img" alt="Lion King">
+     <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">BFG-2</span>
+             <span class="movie-duration"> 2h 40min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+    <div class="movie-card children">
+    <img src="{% static 'images/mufasa.jpg' %}" class="movie-img" alt="Lion King">
+     <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Mufasa</span>
+             <span class="movie-duration"> 2h 25min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+  <div class="movie-card children">
+    <img src="{% static 'images/zootopia.jpg' %}" class="movie-img" alt="Lion King">
+     <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Zootopia-2</span>
+             <span class="movie-duration"> 2h 14min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+  <div class="movie-card children">
+    <img src="{% static 'images/stuarat.jpg' %}" class="movie-img" alt="Lion King">
+     <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Stuarat</span>
+             <span class="movie-duration"> 2h 30min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+  <div class="movie-card children">
+    <img src="{% static 'images/Taare Zameen Par 34.jpg' %}" class="movie-img" alt="Lion King">
+     <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Taare Zameen Par</span>
+             <span class="movie-duration"> 2h 14min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+    <div class="movie-card children">
+    <img src="{% static 'images/bhootnath.jpg' %}" class="movie-img" alt="Lion King">
+     <div class="movie-overlay">
+          <div class="movie-info">
+            <span class="movie-title">Bhoothnath</span>
+             <span class="movie-duration"> 2h 14min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+<!-- Telugu -->
+
+  <div class="movie-card telugu">
+    <img src="{% static 'images/rrr new.jpg' %}" class="movie-img" alt="RRR">
+         <div class="movie-overlay">
+          <div class="movie-info">
+          <span class="movie-title">RRR</span>
+          <span class="movie-duration"> 2h 14min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+
+   <div class="movie-card telugu">
+    <img src="{% static 'images/coolie new.jpg' %}" class="movie-img" alt="RRR">
+         <div class="movie-overlay">
+          <div class="movie-info">
+          <span class="movie-title">Coolie</span>
+          <span class="movie-duration"> 2h 30min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+  <div class="movie-card telugu">
+    <img src="{% static 'images/raja sahab new.jpg' %}" class="movie-img" alt="RRR">
+         <div class="movie-overlay">
+          <div class="movie-info">
+          <span class="movie-title">Raja Sahab</span>
+          <span class="movie-duration"> 2h 15min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card telugu">
+    <img src="{% static 'images/sitaraman2.jpg' %}" class="movie-img" alt="RRR">
+         <div class="movie-overlay">
+          <div class="movie-info">
+          <span class="movie-title">Sitaraman</span>
+          <span class="movie-duration"> 2h 45min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card telugu">
+    <img src="{% static 'images/hii nana .jpg' %}" class="movie-img" alt="RRR">
+         <div class="movie-overlay">
+          <div class="movie-info">
+          <span class="movie-title">Hii Nanna</span>
+          <span class="movie-duration"> 2h 40min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card telugu">
+    <img src="{% static 'images/mirai.jpg' %}" class="movie-img" alt="RRR">
+         <div class="movie-overlay">
+          <div class="movie-info">
+          <span class="movie-title">Mirai</span>
+          <span class="movie-duration"> 2h 25min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+  <!-- Gujarati -->
+
+  <div class="movie-card gujarati">
+    <img src="{% static 'images/3-ekka.jpg' %}" class="movie-img" alt="Hellaro">
+      <div class="movie-overlay">
+          <div class="movie-info">
+    <span class="movie-title">3 Ekka</span>
+       <span class="movie-duration"> 2h 20min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card gujarati">
+    <img src="{% static 'images/bhram.jpg' %}"  class="movie-img" alt="Hellaro">
+      <div class="movie-overlay">
+          <div class="movie-info">
+    <span class="movie-title">Bhram</span>
+       <span class="movie-duration"> 2h 40min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card gujarati">
+    <img src="{% static 'images/maharani.jpg' %}" class="movie-img" alt="Hellaro">
+      <div class="movie-overlay">
+          <div class="movie-info">
+    <span class="movie-title">Maharani</span>
+       <span class="movie-duration"> 2h 25min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card gujarati">
+    <img src="{% static 'images/raktbeej.jpg' %}" class="movie-img" alt="Hellaro">
+      <div class="movie-overlay">
+          <div class="movie-info">
+    <span class="movie-title">Raktbeej</span>
+       <span class="movie-duration"> 2h 30min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+  <div class="movie-card gujarati">
+    <img src="{% static 'images/deda.jpg' %}" class="movie-img" alt="Hellaro">
+      <div class="movie-overlay">
+          <div class="movie-info">
+    <span class="movie-title">Deda</span>
+       <span class="movie-duration"> 2h 50min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+ <div class="movie-card gujarati">
+    <img src="{% static 'images/umbaroo.jpg' %}" class="movie-img" alt="Hellaro">
+      <div class="movie-overlay">
+          <div class="movie-info">
+    <span class="movie-title">Umbaroo</span>
+       <span class="movie-duration"> 2h 10min</span>
+          </div>
+        <button class="like-btn">&#10084;</button> 
+      </div>
+  </div>
+
+</div>
+</div>
+
+ {% include 'footer.html' %}

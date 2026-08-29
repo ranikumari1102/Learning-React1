@@ -1,0 +1,73 @@
+{% load static %}
+
+{% include 'header.html' %}
+
+
+{% if messages %}
+    {% for message in messages %}
+    <script>
+        alert("{{ message }}");
+    </script>
+    {% endfor %}
+{% endif %}  
+
+
+<div class="approach">
+  <div class="heading">
+    <h3>contact us</h3>
+    <h1>leave a message</h1>
+    <p>if you have question regarding our services, feel free to contact us using the form below</p>
+  </div>
+
+  <div class="first">
+<div class="left">
+  <section>
+  <i class="fa-solid fa-location-dot fa-beat" style="color: #cfd1d3;"></i>
+  <h2>address</h2>
+  <p>123 Cineplex road, Near City Mall , Mumbai , India</p>
+</section>
+
+<section>
+   <i class="fa-solid fa-phone fa-beat" style="color: #9a8d8d;"></i>
+   <h2>phone</h2>
+  <p>123-456-78910548</p>
+</section>
+
+<section>
+<i class="fa-solid fa-envelope fa-beat" style="color: #b1b4b9;"></i>
+  <h2>email</h2>
+  <p>support@moviebooking.com</p>
+</section>
+</div>
+ 
+<div class="contact">
+  <!-- <form id="contactForm">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <input type="tel" placeholder="Your Phone">
+      <textarea placeholder="your message"></textarea>
+      <button class="btn2">SUBMIT</button>
+  </form> -->
+
+  <!-- <form method="POST"> -->
+
+    <form method="POST" id="contactForm">
+    {% csrf_token %}
+    <input autocomplete="off" type="text" name="name" placeholder="Your Name" required>
+    <input autocomplete="off" type="email" name="email" placeholder="Your Email" required>
+     <input autocomplete="off"type="tel" name="phone" placeholder="Your PhoneNo" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+
+    <button  class="btn2" type="submit">submit form</button>
+</form>
+
+  </div>
+
+</div>  
+</div>
+
+</div>
+
+{% include 'footer.html' %}
+
+

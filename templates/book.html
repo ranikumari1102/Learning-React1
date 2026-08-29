@@ -1,0 +1,79 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <div class="book-container">
+  <h1>Book Your Tickets</h1>
+  <div class="book-card">
+    <form id="bookForm" method="POST" action="{% url 'book' %}" class="book-wrapper">
+  {% csrf_token %}
+    
+      <label for="movieName">Movie Name</label>
+<input type="text" id="movieName" name="movie" class="booking-input" value="{{ movie }}" readonly />
+
+<label for="ticketPrice">Ticket Price (₹)</label>
+<input type="text" id="ticketPrice" name="price" class="booking-input" value="{{ price }}" readonly />
+
+
+    <label>Select Seats</label>
+      <div class="seat-grid">
+        <button type="button" class="seat-button seat-available" data-seat="A1">A1</button>
+        <button type="button" class="seat-button seat-available" data-seat="A2">A2</button>
+        <button type="button" class="seat-button seat-available" data-seat="A3">A3</button>
+        <button type="button" class="seat-button seat-available" data-seat="A4">A4</button>
+        <button type="button" class="seat-button seat-available" data-seat="A5">A5</button>
+
+        <button type="button" class="seat-button seat-available" data-seat="B1">B1</button>
+        <button type="button" class="seat-button seat-available" data-seat="B2">B2</button>
+        <button type="button" class="seat-button seat-available" data-seat="B3">B3</button>
+        <button type="button" class="seat-button seat-available" data-seat="B4">B4</button>
+        <button type="button" class="seat-button seat-available" data-seat="B5">B5</button>
+
+        <button type="button" class="seat-button seat-available" data-seat="C1">C1</button>
+        <button type="button" class="seat-button seat-available" data-seat="C2">C2</button>
+        <button type="button" class="seat-button seat-available" data-seat="C3">C3</button>
+        <button type="button" class="seat-button seat-available" data-seat="C4">C4</button>
+        <button type="button" class="seat-button seat-available" data-seat="C5">C5</button>
+      </div>
+      
+      <input type="hidden" name="seats" id="selected-seats">
+
+      <div class="booking-summary">
+        <p>Total Price: ₹<span id="totalPrice">0</span></p>
+        <p>Selected Seats: <span id="selectedSeats">None</span></p>
+
+        <label for="userName">Your Name</label>
+        <input type="text" id="userName" name="userName" class="booking-input" required placeholder="Enter your name" />
+
+        <label for="userEmail">Your Email</label>
+        <input type="email" id="userEmail" name="userEmail" class="booking-input" required placeholder="Enter your email" />
+
+        <label for="userPhone">Contact Number</label>
+        <input type="tel" id="userPhone" name="userPhone" class="booking-input" required placeholder="Enter your number" />
+
+        <button type="submit" class="booking-confirm-btn">Confirm Booking</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+{% if messages %}
+    {% for message in messages %}
+        <script>
+            alert("{{ message }}");
+        </script>
+    {% endfor %}
+{% endif %}
+
+<script src="{% static 'movies.js' %}"></script>
+  <script src="{% static 'script.js' %}"></script>
+</body>
+</html>

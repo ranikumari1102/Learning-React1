@@ -1,0 +1,185 @@
+{% load static %}
+
+{% include 'header.html' %}
+ 
+<div class="home">
+<!-- first container  -->
+
+<div class="movieCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{% static 'images/kesari-chapter-2.jpg' %}" alt="Movie 1" />
+      <div class="carousel-caption text-center">
+        <h2>Kesari2 - The Final Charge</h2>
+        <p>when legends fall,heroes rise</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="{% static '/images/Jewel-Thief-The-Heist-Begins-Netflix-Artwork.jpg' %}" alt="Movie 2" />
+      <div class="carousel-caption text-center">
+        <h2>jewel theif</h2>
+        <p>every treasure come with a trap</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/chaava.png' %}" alt="Movie 3" />
+      <div class="carousel-caption text-center">
+        <h2>chaava</h2>
+        <p>blood , honour , and the call of destiny</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Optional carousel controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#movieCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#movieCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- now showing  -->
+<section class="showing">
+  <h1>now showing</h1>
+  <div class="grid">
+
+    <div class="box">
+      <img src="{% static 'images/black-magic.jpg' %}" alt="shaitaan">
+      <!-- <form method="POST" action="{% url 'book' %}">
+        {% csrf_token %}
+        <input type="hidden" name="movie" value="shaitaan">
+        <input type="hidden" name="price" value="200">
+        <button type="submit" class="box_button">Book Tickets</button>
+      </form> -->
+      <a href="{% url 'book' %}?movie=shaitaan&price=200" class="box_button">Book Tickets</a>
+
+    </div>
+
+    <div class="box">
+      <img src="{% static 'images/jawan1.jpg' %}" alt="jawan">
+      <!-- <form method="POST" action="{% url 'book' %}">
+        {% csrf_token %}
+        <input type="hidden" name="movie" value="jawan">
+        <input type="hidden" name="price" value="190">
+        <button type="submit" class="box_button">Book Tickets</button>
+      </form> -->
+      <a href="{% url 'book' %}?movie=jawan&price=190" class="box_button">Book Tickets</a>
+    </div>
+
+    <div class="box">
+      <img src="{% static 'images/mission impossible1.jpg' %}" alt="Mission-Impossible-final-reckoning">
+      <!-- <form method="POST" action="{% url 'book' %}">
+        {% csrf_token %}
+        <input type="hidden" name="movie" value="mission impossible1">
+        <input type="hidden" name="price" value="230">
+        <button type="submit" class="box_button">Book Tickets</button>
+      </form> -->
+      <a href="{% url 'book' %}?movie=mission+impossible1&price=230" class="box_button">Book Tickets</a>
+
+    </div>
+
+    <div class="box">
+      <img src="{% static 'images/fighter.jpg' %}" alt="fighter">
+     <a href="{% url 'book' %}?movie=fighter&price=240" class="box_button">Book Tickets</a>
+
+    </div>
+
+    <div class="box">
+      <img src="{% static 'images/the-conjuring-3.jpg' %}" alt="conjuring-3">
+      <!-- <form method="POST" action="{% url 'book' %}">
+        {% csrf_token %}
+        <input type="hidden" name="movie" value="conjuring-3">
+        <input type="hidden" name="price" value="250">
+        <button type="submit" class="box_button">Book Tickets</button>
+      </form> -->
+      <a href="{% url 'book' %}?movie=conjuring-3&price=250" class="box_button">Book Tickets</a>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- new releases  -->
+<div class="release">
+  <h1>New Release</h1>
+  <a href="{% url 'movies' %}">SHOW ALL</a>
+</div>
+<section class="movie_section">
+  <div class="movie">
+    <img src="{% static 'images/metro-in-dino.jpg' %}" alt="movie 1">
+    <div class="description"> thrilling action-packed journey through the city's dark underworld</div>
+    <!-- <form method="POST" action="{% url 'book' %}">
+    {% csrf_token %}
+    <input type="hidden" name="movie" value="metro-in-dino">
+    <input type="hidden" name="price" value="240">
+    <button type="submit" class="movie_button">Book Tickets</button>
+</form> -->
+<a href="{% url 'book' %}?movie=metro-in-dino&price=240" class="movie_button">Book Tickets</a>
+
+
+  </div>
+
+  <div class="movie">
+    <img src="{% static 'images/husefull5-2.jpg' %}" alt="movie 2">
+    <div class="description">fun-filled comedy crazy situation, hillarious misunderstandings</div>
+   <!-- <form method="POST" action="{% url 'book' %}">
+    {% csrf_token %}
+    <input type="hidden" name="movie" value="housefull-5">
+    <input type="hidden" name="price" value="230">
+    <button type="submit" class="movie_button">Book Tickets</button>
+</form> -->
+<a href="{% url 'book' %}?movie=housefull-5&price=230" class="movie_button">Book Tickets</a>
+
+  </div>
+
+  <div class="movie">
+    <img src="{% static 'images/Raid 2 Movie Review.jpg' %}" alt="">
+    <div class="description"> crime thriller showing officers battle against powerful officer</div>
+   <!-- <form method="POST" action="{% url 'book' %}">
+    {% csrf_token %}
+    <input type="hidden" name="movie" value="housefull-5">
+    <input type="hidden" name="price" value="210">
+    <button type="submit" class="movie_button">Book Tickets</button>
+</form> -->
+
+<a href="{% url 'book' %}?movie=housefull-5&price=210" class="movie_button">Book Tickets</a>
+ </div>
+
+  <div class="movie">
+    <img src="{% static 'images/Sitaare-Zameen-Par-1750452491210.jpg' %}" alt="movie 3">
+    <div class="description">heartfelt drama of child,journey to face and overcome challenges</div>
+    <!-- <form method="POST" action="{% url 'book' %}">
+    {% csrf_token %}
+    <input type="hidden" name="movie" value="sitaare">
+    <input type="hidden" name="price" value="200">
+    <button type="submit" class="movie_button">Book Tickets</button>
+</form> -->
+<a href="{% url 'book' %}?movie=sitaare&price=200" class="movie_button">Book Tickets</a>
+
+  </div>
+
+  <div class="movie">
+    <img src="{% static 'images/brahmastra-4.jpg' %}" alt="Brahmastra">
+    <div class="description">Ancient divine weapon, ultimate destruction, immense power used.</div>
+    <!-- <form method="POST" action="{% url 'book' %}">
+    {% csrf_token %}
+    <input type="hidden" name="movie" value="Brahmastra">
+    <input type="hidden" name="price" value="200">
+    <button type="submit" class="movie_button">Book Tickets</button>
+</form> -->
+<a href="{% url 'book' %}?movie=Brahmastra&price=200" class="movie_button">Book Tickets</a>
+
+</div>
+
+</section>
+</div>
+
+</div>
+
+{% include 'footer.html' %}
